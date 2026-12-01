@@ -21,10 +21,10 @@
   },
   "homepage": "https://github.com/MattIPv4/slack-papertrail#readme",
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10"
+    "lint-staged": "^17.6.2",
+    "prettier": "^3.10.1"
   },
   "dependencies": {
     "@slack/bolt": "^5.1.0"
