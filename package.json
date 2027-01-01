@@ -27,6 +27,6 @@
     "prettier": "^3.10.3"
   },
   "dependencies": {
-    "@slack/bolt": "^5.1.0"
+    "@slack/bolt": "^5.2.1"
   }
 }
